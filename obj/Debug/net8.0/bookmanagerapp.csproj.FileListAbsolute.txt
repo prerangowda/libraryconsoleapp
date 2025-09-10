@@ -1,0 +1,14 @@
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\bin\Debug\net8.0\bookmanagerapp.exe
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\bin\Debug\net8.0\bookmanagerapp.deps.json
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\bin\Debug\net8.0\bookmanagerapp.runtimeconfig.json
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\bin\Debug\net8.0\bookmanagerapp.dll
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\bin\Debug\net8.0\bookmanagerapp.pdb
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\obj\Debug\net8.0\bookmanagerapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\obj\Debug\net8.0\bookmanagerapp.AssemblyInfoInputs.cache
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\obj\Debug\net8.0\bookmanagerapp.AssemblyInfo.cs
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\obj\Debug\net8.0\bookmanagerapp.csproj.CoreCompileInputs.cache
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\obj\Debug\net8.0\bookmanagerapp.dll
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\obj\Debug\net8.0\refint\bookmanagerapp.dll
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\obj\Debug\net8.0\bookmanagerapp.pdb
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\obj\Debug\net8.0\bookmanagerapp.genruntimeconfig.cache
+C:\visual studio projects\bookmanagerapp\bookmanagerapp\obj\Debug\net8.0\ref\bookmanagerapp.dll
